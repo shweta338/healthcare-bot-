@@ -13,7 +13,7 @@ document.addEventListener('DOMContentLoaded', function() {
             const responseExplanation = document.getElementById('responseExplanation');
             
             // API Configuration
-            const OPENROUTER_API_KEY = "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";
+            const OPENROUTER_API_KEY = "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";
             const HTTP_REFERER_URL = window.location.origin;
             
             // Dashboard toggle functionality
