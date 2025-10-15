@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Healthcare Chatbot with AI Transparency</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+   
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>HealthCare Assistant</h1>
+            <p>Your virtual healthcare companion for medical information and support</p>
+        </div>
+        
+        <div class="main-content">
+            <div class="info-cards">
+                <div class="card">
+                    <h3><i class="fas fa-heartbeat"></i> General Health</h3>
+                    <p>Get information about common health conditions, symptoms, and preventive care to maintain your well-being.</p>
+                </div>
+                <div class="card">
+                    <h3><i class="fas fa-pills"></i> Medication Info</h3>
+                    <p>Learn about medications, their uses, side effects, and interactions with other drugs or supplements.</p>
+                </div>
+                <div class="card">
+                    <h3><i class="fas fa-apple-alt"></i> Healthy Living</h3>
+                    <p>Tips for nutrition, exercise, mental health, and overall wellness to improve your quality of life.</p>
+                </div>
+            </div>
+            
+            <div class="chat-wrapper">
+                <div class="chat-container" id="chatWindow">
+                    <div class="chat-header">
+                        <h3>HealthCare Assistant</h3>
+                        <button class="minimize-btn" id="minimizeBtn">−</button>
+                    </div>
+                    <div class="chat-messages" id="chatMessages">
+                        <div class="message bot-message">
+                            Hello! I'm your healthcare assistant. How can I help you today?
+                            <div class="timestamp">Just now</div>
+                        </div>
+                    </div>
+                    <div class="chat-input">
+                        <input type="text" id="userInput" placeholder="Describe your symptoms or ask a question...">
+                        <button id="sendBtn">Send</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="disclaimer">
+            <i class="fas fa-exclamation-triangle"></i>
+            <p style="color: red; margin: 0;">Disclaimer: This chatbot provides general health information and is not a substitute for professional medical advice. Always consult a healthcare provider for personal medical concerns.</p>
+        </div>
+        
+        <!-- AI Transparency Dashboard -->
+        <div class="dashboard-container" id="dashboard">
+            <div class="dashboard-header" id="dashboardToggle">
+                <h3><i class="fas fa-robot"></i> AI Transparency Dashboard</h3>
+                <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="dashboard-content" id="dashboardContent">
+                <!-- 1. User Input -->
+                <div class="dashboard-section">
+                    <h4><i class="fas fa-user-circle"></i> User Input</h4>
+                    <p id="userInputDisplay">No input yet. Type a message to see how the AI processes it.</p>
+                </div>
+                
+                <!-- 2. Symptoms Identified -->
+                <div class="dashboard-section">
+                    <h4><i class="fas fa-stethoscope"></i> Symptoms Identified</h4>
+                    <div id="symptomsList">
+                        <p>No symptoms identified yet</p>
+                    </div>
+                </div>
+                
+                <!-- 3. AI Processing Logic -->
+                <div class="dashboard-section">
+                    <h4><i class="fas fa-brain"></i> AI Processing Logic</h4>
+                    <div class="logic-flow" id="logicFlow">
+                        <p>Waiting for user input...</p>
+                    </div>
+                </div>
+                
+                <!-- 4. Response Explanation -->
+                <div class="dashboard-section">
+                    <h4><i class="fas fa-comment-medical"></i> Response Explanation</h4>
+                    <p id="responseExplanation">No response generated yet</p>
+                </div>
+                
+                <!-- 5. Model Information -->
+                <div class="dashboard-section">
+                    <h4><i class="fas fa-microchip"></i> Model Information</h4>
+                    <div class="model-info">
+                        <p><strong>Model:</strong> GPT-3.5 Turbo (via OpenRouter API)</p>
+                        <p><strong>Confidence Level:</strong> 
+                            <div class="confidence-meter">
+                                <div class="confidence-bar">
+                                    <div class="confidence-fill"></div>
+                                </div>
+                                <span>85%</span>
+                            </div>
+                        </p>
+                        <p><strong>Knowledge Base:</strong> WHO guidelines, medical journals, clinical databases</p>
+                        <p><strong>Last Updated:</strong> March 2023</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+    <script src="index.js"></script>
+        
+
+        
+        
